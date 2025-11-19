@@ -1,0 +1,19 @@
+{
+  "name": "dockerized-node-app",
+  "version": "1.0.0",
+  "description": "Minimal Express app for Docker demo",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
